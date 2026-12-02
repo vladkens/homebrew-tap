@@ -1,14 +1,14 @@
 class Trivm < Formula
   desc "Test desktop apps on macOS, Linux and Windows VMs, driven by coding agents"
   homepage "https://github.com/vladkens/trivm"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   depends_on arch: :arm64
   depends_on macos: :golden_gate
 
-  url "https://github.com/vladkens/trivm/releases/download/v0.1.0/trivm-v0.1.0-aarch64-apple-darwin.tar.gz"
-  sha256 "ce8f46af57b2c1208e238c16f2e79f793938a8e8700bd42be32274b9be621454"
+  url "https://github.com/vladkens/trivm/releases/download/v0.2.0/trivm-v0.2.0-aarch64-apple-darwin.tar.gz"
+  sha256 "b49386557fc6311a2aa46d48a6746c6ffd08ba5c2fbc5eab3f3bee112adc886e"
 
   def install
     bin.install "trivm"
