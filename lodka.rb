@@ -1,14 +1,14 @@
 class Lodka < Formula
   desc "Small, fast Docker VM for Apple silicon Macs"
   homepage "https://github.com/vladkens/lodka"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
-  url "https://github.com/vladkens/lodka/releases/download/v0.1.1/lodka-v0.1.1-aarch64-apple-darwin.tar.gz"
-  sha256 "1e1772e905c62770cc3a2205ec701849c3d351eedd8e33f07c0bc759c6862773"
+  url "https://github.com/vladkens/lodka/releases/download/v0.2.0/lodka-v0.2.0-aarch64-apple-darwin.tar.gz"
+  sha256 "81e530eaf6fd41f136b235181eecddd781f4a0898dd9d6c4d48bcd2d7e2e772b"
 
   def install
     bin.install "lodka"
