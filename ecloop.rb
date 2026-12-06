@@ -3,10 +3,9 @@ class Ecloop < Formula
   homepage "https://github.com/vladkens/ecloop"
   version "0.5.0"
   license "MIT"
-  
-  url "https://github.com/vladkens/ecloop.git",
-    tag:      "v0.5.0",
-    revision: "75cd5c04fb2eed6485fd833d591f2f12bc6c474d"
+
+  url "https://github.com/vladkens/ecloop/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "045dcc8f59b327382d0421d9a93c709970c7ee2bd9848720552cee4f43a25ea6"
 
   def install
     system "make"
