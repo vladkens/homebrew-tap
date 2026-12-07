@@ -1,8 +1,8 @@
 class Wavo < Formula
   desc "Speech-to-text on the GPU: Parakeet, GigaAM, Whisper and Moonshine"
   homepage "https://github.com/vladkens/wavo"
-  url "https://github.com/vladkens/wavo/releases/download/v0.7.2/wavo-v0.7.2-aarch64-apple-darwin.tar.gz"
-  sha256 "7f1e9861c3655e8f3e4fe7e13ee08b51350fe499a4866c1d266a8726d66752fa"
+  url "https://github.com/vladkens/wavo/releases/download/v0.8.0/wavo-v0.8.0-aarch64-apple-darwin.tar.gz"
+  sha256 "9b985aa7605798f0a816f74ee7739077483c3dd401d1a255a6b63cdabc446d91"
   license "MIT"
 
   on_macos do
@@ -11,12 +11,12 @@ class Wavo < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/vladkens/wavo/releases/download/v0.7.2/wavo-v0.7.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "51289b810d582c147d6cb54804ead4fa95e885c12bb75c087b30a5973c2957bb"
+      url "https://github.com/vladkens/wavo/releases/download/v0.8.0/wavo-v0.8.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8418c56a62ee15a9737634569e718167b9ae4f6be777b0656b8d6ad19a275eaa"
     end
     on_intel do
-      url "https://github.com/vladkens/wavo/releases/download/v0.7.2/wavo-v0.7.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5d95b5fd37453af153e4b3ad02af365d746de8784e2308d01c4c0a0aefd42203"
+      url "https://github.com/vladkens/wavo/releases/download/v0.8.0/wavo-v0.8.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cbf23ac0dc5a9c057ef3d8fe9c9d5d34ee1fc6d4767ae50f0c3910b218be437f"
     end
   end
 
