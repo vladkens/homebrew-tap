@@ -1,13 +1,13 @@
 cask "awake" do
-  version "0.2.1"
+  version "0.3.0"
 
   on_arm do
-    url "https://github.com/vladkens/awake/releases/download/v0.2.1/Awake-v0.2.1-macos-aarch64.dmg"
-    sha256 "a9774aea129fd75b3ed9debdbd872b7b8520fa17b0d5f341a76e19232b6edca6"
+    url "https://github.com/vladkens/awake/releases/download/v0.3.0/Awake-v0.3.0-macos-aarch64.dmg"
+    sha256 "ac8be0d7e2a4409c96f1d4060436ce5cbec9e91d07b36a563642803f710faa74"
   end
   on_intel do
-    url "https://github.com/vladkens/awake/releases/download/v0.2.1/Awake-v0.2.1-macos-x86_64.dmg"
-    sha256 "73e788d12aec962b8f935d3cc679a88f01f026a8b8ea7c285f4ec02a021f2fee"
+    url "https://github.com/vladkens/awake/releases/download/v0.3.0/Awake-v0.3.0-macos-x86_64.dmg"
+    sha256 "9721cfdea4a5b67de139b7fee63a4d813222f3b0b59168f3c4bef2ef3472e8c7"
   end
 
   name "Awake"
